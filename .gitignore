@@ -1,0 +1,21 @@
+# Out-of-source CMake/Ninja builds and local configuration
+/build/
+/backup/
+/build-*/
+/cmake-build-*/
+/CMakeUserPresets.json
+/compile_commands.json
+
+# Local compiler outputs, including the original standalone demo
+*.exe
+*.dll
+*.a
+*.o
+*.obj
+*.pdb
+
+# Keep the Stage 03 reference run alongside its interpretation.
+/results/*
+!/results/README.md
+!/results/accuracy.csv
+!/results/runtime.csv
